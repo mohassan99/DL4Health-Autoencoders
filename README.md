@@ -2,7 +2,7 @@
 
 PyTorch implementation of three autoencoder variants for unsupervised feature learning over EHR-style clinical data.
 
-**[View Notebook](HW4_Autoencoder.ipynb)** · Part of [DL4Health](https://github.com/mohassan99/DL4Health) · CS 598, UIUC MCS-DS
+Part of the [DL4Health](https://github.com/mohassan99/DL4Health) project series.
 
 ---
 
@@ -37,6 +37,3 @@ Three autoencoder architectures implemented and compared on the same EHR-style d
 
 ## Skills demonstrated
 `PyTorch` · `Autoencoders` · `Representation Learning` · `Unsupervised Learning` · `Feature Engineering` · `Regularization (L1)` · `Denoising` · `MSE Loss` · `EHR Data` · `Member Segmentation`
-
-## Course
-CS 598 — Deep Learning for Healthcare · University of Illinois Urbana-Champaign · MCS-DS (School of Engineering)
