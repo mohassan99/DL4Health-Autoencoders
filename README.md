@@ -2,7 +2,7 @@
 
 PyTorch implementation of three autoencoder variants for unsupervised feature learning over EHR-style clinical data.
 
-Part of the [DL4Health](https://github.com/mohassan99/DL4Health) project series.
+**[View Notebook](autoencoders-ehr-feature-learning.ipynb)**
 
 ---
 
